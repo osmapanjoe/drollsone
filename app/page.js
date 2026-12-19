@@ -34,7 +34,7 @@ export default async function Home() {
 
       <div id="home" className="hero-wrap">
         <div className={'backdrop' + (bg ? '' : ' empty')} aria-hidden="true">
-          {bg && <img src={`/uploads/${bg}`} alt="" fetchPriority="high" />}
+          {bg && <img src={bg.startsWith('http') ? bg : `/uploads/${bg}`} alt="" fetchPriority="high" />}
         </div>
         <section className="hero">
           <div>
